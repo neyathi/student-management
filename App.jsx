@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
-import StudentForm from "./components/StudentForm.jsx";
-import StudentList from "./components/StudentList.jsx";
-
+import StudentForm from "./StudentForm.jsx";
+import StudentList from "./StudentList.jsx";
 const KEY = "students";
 
 function load() {
